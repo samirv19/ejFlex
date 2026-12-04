@@ -1,0 +1,11 @@
+div {
+    display: flex;
+    flex-flow: row nowrap;
+    
+}
+
+p {
+    background-color: #00ffff;
+    margin-right: 3%;
+    padding-bottom: 5%;
+}
